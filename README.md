@@ -50,3 +50,7 @@ Depois abra no navegador o endereço que aparece na janela, normalmente http://1
 - 27/12/2026: escolha automática de uma porta livre.
 - 27/12/2026: porta habitual passou de 8050 para 8065, porque a 8050 é usada por outra aplicação.
 - 28/12/2026: corrigidas as linhas em branco que podiam aparecer na lista ao mudar o filtro ou o WMS; indicação de que o WMS é do IBGE.
+
+## Licença
+
+O código está sob a licença [MIT](LICENSE), de Ronaldo. As camadas e as legendas são do IBGE e o mapa de fundo é do OpenStreetMap: seguem as condições das respetivas fontes.
