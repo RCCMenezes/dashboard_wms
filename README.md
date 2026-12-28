@@ -1,5 +1,7 @@
 # Dashboard de camadas WMS
 
+![Dashboard com a lista de camadas à esquerda e o mapa da densidade demográfica por município em 2022, com a legenda](imagens/dashboard.png)
+
 Aplicação web em Python, feita com a biblioteca Dash. Consulta um WMS (Web Map Service, serviço de mapas na Web), lista as camadas e mostra num mapa as que forem escolhidas. Funciona sozinha: não usa inteligência artificial, nem o QGIS, nem o plugin MCP.
 
 **O WMS usado é do IBGE (Instituto Brasileiro de Geografia e Estatística)**: o serviço de mapas do Censo 2022. As camadas e as legendas são do IBGE; esta aplicação apenas as consulta e mostra, e não é um produto do IBGE.
@@ -11,6 +13,7 @@ Aplicação web em Python, feita com a biblioteca Dash. Consulta um WMS (Web Map
 | `app.py` | A aplicação |
 | `assets/estilo.css` | O aspeto da página |
 | `assets/avisos.js` | O aviso que aparece quando o serviço não devolve uma imagem |
+| `imagens/dashboard.png` | A imagem mostrada no início desta página |
 | `requirements.txt` | As bibliotecas necessárias, com as versões testadas |
 
 ## Como usar
