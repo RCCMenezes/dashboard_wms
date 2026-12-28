@@ -1,0 +1,29 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 14px/1.4 "Segoe UI", system-ui, sans-serif; color: #1d2733; }
+.pagina { display: flex; height: 100vh; }
+.painel { width: 360px; flex: none; display: flex; flex-direction: column; padding: 16px; border-right: 1px solid #d5dbe1; background: #fff; }
+.painel h1 { font-size: 20px; margin: 0 0 12px; }
+.painel label[for] { font-weight: 600; margin: 8px 0 4px; }
+.painel .campo, .painel .campo input { width: 100%; }
+.botao { margin-top: 8px; padding: 8px 12px; border: 0; border-radius: 4px; background: #14577d; color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+.botao:hover { background: #0e4362; }
+.estado { min-height: 20px; margin-top: 8px; color: #526170; overflow-wrap: anywhere; }
+.erro { color: #a61b1b; }
+.lista { flex: 1; min-height: 0; overflow-y: auto; margin-top: 8px; border-top: 1px solid #d5dbe1; }
+.lista label { display: flex !important; align-items: flex-start; gap: 8px; padding: 8px 4px; border-bottom: 1px solid #eef1f4; cursor: pointer; }
+.lista label:hover { background: #f3f7fa; }
+.lista input { margin-top: 3px; flex: none; }
+.lista label { white-space: pre-line; overflow-wrap: anywhere; }
+.lista label > :last-child { min-width: 0; }
+.zona-mapa { position: relative; flex: 1; min-width: 0; }
+.mapa { width: 100%; height: 100%; }
+.legenda { position: absolute; right: 12px; bottom: 28px; z-index: 1000; max-width: 300px; max-height: 60%; overflow: auto; padding: 12px; background: #fff; border-radius: 4px; box-shadow: 0 1px 6px rgba(0,0,0,.3); }
+.legenda figure { margin: 0 0 12px; }
+.legenda figure:last-child { margin: 0; }
+.legenda figcaption { font-weight: 600; margin-bottom: 4px; overflow-wrap: anywhere; }
+@media (max-width: 760px) {
+  .pagina { flex-direction: column; }
+  .painel { width: 100%; height: 50vh; border-right: 0; border-bottom: 1px solid #d5dbe1; }
+}
+.aviso { position: absolute; top: 12px; left: 60px; right: 12px; z-index: 1000; padding: 8px 12px; background: #fff; color: #a61b1b; border-left: 4px solid #a61b1b; border-radius: 4px; overflow-wrap: anywhere; }
+.aviso:empty { display: none; }
